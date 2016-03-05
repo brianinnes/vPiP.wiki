@@ -15,7 +15,10 @@
    id="svg3336"
    version="1.1"
    inkscape:version="0.91 r13725"
-   sodipodi:docname="coordinates.svg">
+   sodipodi:docname="coordinates.svg"
+   inkscape:export-filename="/Users/brian/Projects/gitProjects/pycupi.wiki/coordinates.png"
+   inkscape:export-xdpi="90"
+   inkscape:export-ydpi="90">
   <defs
      id="defs3338">
     <marker
@@ -273,7 +276,7 @@
      inkscape:window-width="1720"
      inkscape:window-height="1113"
      inkscape:window-x="149"
-     inkscape:window-y="23"
+     inkscape:window-y="46"
      inkscape:window-maximized="0">
     <sodipodi:guide
        position="0,0"
@@ -797,7 +800,7 @@
            height="330"
            x="200"
            y="212.3622" /></flowRegion><flowPara
-         id="flowPara3497"></flowPara></flowRoot>    <flowRoot
+         id="flowPara3497" /></flowRoot>    <flowRoot
        style="fill:#aae0f0;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:butt;fill-opacity:1;font-family:Sans;font-style:normal;font-weight:normal;font-size:40px;line-height:125%;letter-spacing:0px;word-spacing:0px;"
        id="flowRoot3499"
        xml:space="preserve"><flowRegion
@@ -808,7 +811,7 @@
            width="260"
            id="rect3503"
            style="fill:#aae0f0;fill-opacity:1;" /></flowRegion><flowPara
-         id="flowPara3505"></flowPara></flowRoot>    <text
+         id="flowPara3505" /></flowRoot>    <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:Sans;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="290.71429"
