@@ -2,26 +2,26 @@
 Version 2 of the vPiP architecture uses a message bus allow the various components making up the drawing system to communicate.  This will allow remote monitoring of a machine, or having multiple machines draw the same drawing.   
 The message bus uses the [MQTT protocol](http://mqtt.org).  A single application can take on multiple roles in the diagram below or the roles can be separated into individual applications, so long as the communication protocol set out below is followed.   
 
-![Key components](plotting machine architecture.png)
+![Key components](plottingMachineArchitecture.png)
 
 ## Components   
 #### BoardDriver   
-The [Board Driver](boardDriver.md) takes drawing instructions and creates instructions for the 2 stepper motors and pen servo.  
+The [Board Driver](boardDriver) takes drawing instructions and creates instructions for the 2 stepper motors and pen servo.  
 
 #### Render engine   
-The [Render Engine](renderEngine.md) accepts instructions to create drawing instructions for the Board Driver.  A Render Engine could handle a particular type of job, such as render an SVG or could contain multiple render options.
+The [Render Engine](renderEngine) accepts instructions to create drawing instructions for the Board Driver.  A Render Engine could handle a particular type of job, such as render an SVG or could contain multiple render options.
 
 #### Web UI   
-The [Web UI](webUI.md) is the user interface to the system.  It may choose to also act as a virtual plotter to be able to create images of what the plotter is drawing.
+The [Web UI](webUI) is the user interface to the system.  It may choose to also act as a virtual plotter to be able to create images of what the plotter is drawing.
 
 #### Mobile Control application
-The [Mobile Control App](mobileApp.md) is a mobile app version of the Web UI
+The [Mobile Control App](mobileApp) is a mobile app version of the Web UI
 
 #### Command Line interface
-The [command line interface (CLI)](cli.md) is an application thay can be incorporated into scripts or used on the command line to allow commands to be sent in to the system.
+The [command line interface (CLI)](cli) is an application thay can be incorporated into scripts or used on the command line to allow commands to be sent in to the system.
 
 #### Rest application
-The [REST API](restAPI.md) provides a programatic interface to allow the drawing system to be extended and incorporated into other applications.
+The [REST API](restAPI) provides a programatic interface to allow the drawing system to be extended and incorporated into other applications.
 
 ## Messages   
 The message bus is a pub/sub messaging system based on MQTT.  
