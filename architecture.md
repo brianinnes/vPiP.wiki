@@ -6,7 +6,7 @@ The message bus uses the [MQTT protocol](http://mqtt.org).  A single application
 
 ## Components   
 #### Stepper Driver   
-The [Stepper Driver](boardDriver) takes drawing instructions and creates instructions for the 2 stepper motors and pen servo.  
+The [Stepper Driver](stepperDriver) takes drawing instructions and creates instructions for the 2 stepper motors and pen servo.  
 
 #### Render engine   
 The [Render Engine](renderEngine) accepts instructions to create drawing instructions for the Board Driver.  A Render Engine could handle a particular type of job, such as render an SVG or could contain multiple render options.
